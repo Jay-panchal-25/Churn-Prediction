@@ -32,19 +32,26 @@
 - Bulk Prediction: upload CSV and download predictions
 - Model Performance: metrics, classification report, feature importance, and best params
 
-**Project Structure**
-- `app.py` Streamlit landing page
-- `pages/1_Single_Prediction.py` Single customer prediction UI
-- `pages/2_Bulk_Prediction.py` Bulk CSV prediction UI
-- `pages/3_Model_Performance.py` Model metrics, report, and feature importance
-- `churn_predication.py` Training script (data prep, model search, evaluation, save artifacts)
-- `utils.py` Shared helpers for loading model and running predictions
-- `model/` Saved artifacts:
-  - `churn_model.pkl`
-  - `best_threshold.pkl`
-  - `encoders.pkl`
-  - `feature_columns.pkl`
-- `Datasets/` Training dataset location
+## Project Structure
+```
+churn-predictor/
+├── app.py                        # Streamlit landing page & navigation
+├── churn_predication.py          # Training pipeline: data prep, model search, evaluation & artifact export
+├── utils.py                      # Shared helpers for model loading and inference
+│
+├── pages/
+│   ├── 1_Single_Prediction.py    # Predict churn for a single customer
+│   ├── 2_Bulk_Prediction.py      # Batch predictions via CSV upload
+│   └── 3_Model_Performance.py    # Model metrics, classification report & feature importance
+│
+├── model/
+│   ├── churn_model.pkl           # Trained model
+│   ├── best_threshold.pkl        # Optimal decision threshold
+│   ├── encoders.pkl              # Fitted label/one-hot encoders
+│   └── feature_columns.pkl       # Feature column order for inference
+│
+└── Datasets/                     # Raw training data
+```
 
 **Setup**
 1. Create and activate a virtual environment
