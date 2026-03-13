@@ -35,22 +35,22 @@
 ## Project Structure
 ```
 churn-predictor/
-├── app.py                        # Streamlit landing page & navigation
-├── churn_predication.py          # Training pipeline: data prep, model search, evaluation & artifact export
-├── utils.py                      # Shared helpers for model loading and inference
+├── app.py                        
+├── churn_predication.py         
+├── utils.py                      
 │
 ├── pages/
-│   ├── 1_Single_Prediction.py    # Predict churn for a single customer
-│   ├── 2_Bulk_Prediction.py      # Batch predictions via CSV upload
-│   └── 3_Model_Performance.py    # Model metrics, classification report & feature importance
+│   ├── 1_Single_Prediction.py    
+│   ├── 2_Bulk_Prediction.py      
+│   └── 3_Model_Performance.py   
 │
 ├── model/
-│   ├── churn_model.pkl           # Trained model
-│   ├── best_threshold.pkl        # Optimal decision threshold
-│   ├── encoders.pkl              # Fitted label/one-hot encoders
-│   └── feature_columns.pkl       # Feature column order for inference
+│   ├── churn_model.pkl           
+│   ├── best_threshold.pkl        
+│   ├── encoders.pkl             
+│   └── feature_columns.pkl      
 │
-└── Datasets/                     # Raw training data
+└── Datasets/                    
 ```
 
 **Setup**
